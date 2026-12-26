@@ -1,9 +1,9 @@
 {
   "hosts": {
     "103.79.184.97": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "106.55.0.102": {
       "consecutive_failures": 0,
@@ -58,7 +58,7 @@
     "api.bugpk.com": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "api.canxiang.cn": {
       "consecutive_failures": 0,
@@ -131,9 +131,9 @@
       "last_status": "可用"
     },
     "api.xunhuisi.store": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "api.yaohud.cn": {
       "consecutive_failures": 0,
@@ -181,8 +181,8 @@
       "last_status": "可用"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "m-api.ceseet.me": {
@@ -231,14 +231,14 @@
       "last_status": "异常"
     },
     "musicserver.haitangw.cc": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "ncm.kangqiovo.com": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "oiapi.net": {
       "consecutive_failures": 0,
@@ -247,7 +247,7 @@
     },
     "proxy.qishui.vsaa.cn": {
       "consecutive_failures": 2,
-      "last_error": "timeout",
+      "last_error": "refused",
       "last_status": "失效"
     },
     "qt.haitangw.net": {
@@ -258,7 +258,7 @@
     "source.shiqianjiang.cn": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "tang.api.s01s.cn": {
       "consecutive_failures": 2,
@@ -305,7 +305,7 @@
     "helloworld": "可用",
     "huanyin": "可用",
     "huibq": "异常",
-    "hyw": "可用",
+    "hyw": "异常",
     "jiexiang": "可用",
     "juhe": "异常",
     "qdy": "可用",
@@ -314,5 +314,5 @@
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-26 05:53"
+  "updated_at": "2026-12-27 04:42"
 }
